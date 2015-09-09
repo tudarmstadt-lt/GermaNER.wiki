@@ -11,6 +11,7 @@ How to run GermaNER:
        1. `java -jar -i TRAINFILE `OR
        1. `java -jar -i TRAINFILE -t TESTFILE` OR
        1. `java -jar -i TRAINFILE -t TESTFILE -o OUTPUTFILE -c CONFIGFILE`
+Where `-t TESTFILE` is the document to be tagged,` -i TRAINFILE ` is the tarining data, as explainde [here], `-o OUTPUTFILE` is the tagged output file, and `-c CONFIGFILE` is the configuration file as explained [here] and 
     * To tag your document, the document format should be as it is explained here, run it as follows
 
 1. Inside an application
@@ -21,4 +22,3 @@ How to run GermaNER:
 
     * Get the source code from here
     * Compile GermaNER using the following command
-
