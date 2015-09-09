@@ -1,6 +1,6 @@
 How to run GermaNER:
 
-1. From Commandline
+* From Commandline
 
     * Download the jar file from [here](https://github.com/tudarmstadt-lt/GermaNER/releases/download/germaNER0.9.1/GermaNER-09-09-2015.jar)
     * Download the configuration file from [here](https://github.com/tudarmstadt-lt/GermaNER/blob/master/germanner/src/main/resources/config.properties)
@@ -14,11 +14,11 @@ How to run GermaNER:
 
 Where `-t TESTFILE` is the document to be tagged,` -i TRAINFILE ` is the tarining data, as explainde [here], `-o OUTPUTFILE` is the tagged output file, and `-c CONFIGFILE` is the configuration file as explained [here] and 
     * To tag your document, the document format should be as it is explained here, run it as follows
-1. Inside an application
+* Inside an application
 
   TODO
 
-1. From source
+* From source
 
     * Get the source code from here
     * Compile GermaNER using the following command
