@@ -6,3 +6,5 @@ Below are most important configuration elements.
 1. **`modelDir`**="MODEL DIRECTORY">: Set this element to a directory where either a new GermaNER model is saved to, if the mode is `f` or `ft` or you want to use an existing GermaNER model while tagging. If `modelDir` is empty, the builtin GermaNER model will be used.
 
  _**Note**_:The you should use the same feature settings (see below) as the training one when you tag texts. The default model means that all of the following features are used for training so that the tagging also should use all the features. 
+1. **`useFreeBase`**=
+1. **`usePosition`**
