@@ -17,3 +17,26 @@ This gazetteer feature was created through the assembling of several lists conta
 For the FreebaseList, several Freebase lists containing proper nouns were merged. Freebase (Bollacker et al., 2008) is an English community-curated data-base containing well-known places, people and things under CC-BY-license. It contains 47 million lists. The largest task relevant lists as well as lists with frequent NEs such as Country or Currency were chosen for the final list. Please consult the paper for details of the incorporated lists, the preparation of the chosen content and the formatting of the list.
 
 Several other gazetteers were incorporated as features, such as personal name lists extracted with the NameRec tool from ASV Toolbox (Biemann et al., 2008) from large, publicly available corpora. 
+
+## Parts of Speech
+We have incorporated automatically induced POS tags as POS features. This POS induction is based on the system by
+Clark (2003), which clusters words into different classes in an unsupervised fashion, based on distributional
+and morphological information. For this setup, we have used 10 million sentences, which are part of the Leipzig Corpora Collection Richter et al. (2006), and induced 256 different classes.
+
+Additionally, we experimented with classical POS features using the Mate POS tagger (Bohnet, 2010). Our tool will not include this feature as the licenses of the POS tagger and its training data would render our tool unusable for commercial purposes. However, we will provide the possibility to add this feature so that it can be used in an
+academic setting.
+
+## Word Similarity
+This feature group consists of the four most similar words of the current token, obtained from the JoBimText4 (Biemann and Riedl, 2013) distributional thesaurus database, made available in a window of size 2.
+
+## Topic Clusters
+Inspired by the semantic clusters of the ExBsystem, we have applied LDA topic modelling to above-mentioned JoBimText German distributional thesaurus, using the thesaurus entries as ’documents’ for LDA. This results in a fixed number of topic clusters, most of which are quite pure in terms of syntactic and semantic class. We have
+generated different sets of such clusters, each for all words and for uppercase words only, and use the number of its most probable topic as a token’s feature – again, time-shifted in a range of -2 to 2.
+We experimented with sets of 50, 100, 200 and 500 clusters. In the final version we solely use the set of 200 clusters.
+
+## Position feature
+Position feature is the position of the token in the sentence.
+
+## Case feature 
+Case feature is the case of the token, distinguishing between uppercase and lowercase, the beginning of a sentence, camelCase and all uppercase, time shifted between -2 and 2.
+
