@@ -9,7 +9,7 @@ How to run GermaNER:
 
 1. Inside an application
 
-TODO
+  TODO
 
 1. From source
 
