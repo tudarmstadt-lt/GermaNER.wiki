@@ -14,7 +14,6 @@ How to run GermaNER:
 
 Where `-t TESTFILE` is the document to be tagged,` -i TRAINFILE ` is the tarining data, as explainde [here], `-o OUTPUTFILE` is the tagged output file, and `-c CONFIGFILE` is the configuration file as explained [here] and 
     * To tag your document, the document format should be as it is explained here, run it as follows
-
 1. Inside an application
 
   TODO
