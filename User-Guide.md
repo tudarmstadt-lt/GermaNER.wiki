@@ -5,5 +5,3 @@ GermaNER gives you the possibility of testing different feature sets in order to
 
 Default feature set run
 java -jar GermaNER-04-08-2015.jar -testNER.txt 
-
-If you want to use GermaNER for your research or work, cite [this paper](https://www.lt.informatik.tu-darmstadt.de/fileadmin/user_upload/Group_LangTech/publications/BenikovaEtAl_gscl2015_GermaNER.pdf):
