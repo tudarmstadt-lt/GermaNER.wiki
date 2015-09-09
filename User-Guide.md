@@ -2,8 +2,8 @@ How to run GermaNER:
 
 1. From Commandline
 
-    * Download the jar file from [here]
-    * Download the configuration file from [here]
+    * Download the jar file from [here](https://github.com/tudarmstadt-lt/GermaNER/releases/download/germaNER0.9.1/GermaNER-09-09-2015.jar)
+    * Download the configuration file from [here](https://github.com/tudarmstadt-lt/GermaNER/blob/master/germanner/src/main/resources/config.properties)
     * To train a model, run it as follows
     * To tag your document, the document format should be as it is explained here, run it as follows
 
