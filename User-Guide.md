@@ -9,12 +9,12 @@ How to run GermaNER:
     * To test a file that was trained on our model, run as follows:
         * `java -jar GermaNER-09-09-2015.jar -t TESTFILE -o OUTPUTFILE`
         
- where `-o OUTFILE` (name of the outputfile), `-c CONFIGFILE` (name of the configuration file), and `-d OUTPUTFOLDER` (name of the output directory) are optional parameters. 
-However, if you want to test one of your own models, take care that you use the same configuration file as in the training.
+ where `-t TESTFILE` is the document to be tagged and  `-o OUTFILE`  is name of the tagged output file,
+However, if you want to test one of your own models, add the `-c CONFIGFILE` and `-d OUTPUTFOLDER` which are the configuration file used for training and the directory of the saved GermaNER model directory name respectively.  
     * To train (and optionally test) a model, run it as follows
        * `java -jar GermaNER-09-09-2015.jar -f TRAINFILE -t TESTFILE -o OUTPUTFILE -c CONFIGFILE -d OUTPUTFOLDER`
 
-       * Where `-t TESTFILE`, `-o OUTPUTFILE`, and `-c CONFIGFILE` are optional parameters.  `-t TESTFILE` is the document to be tagged,` -f TRAINFILE ` is the training data, as explained [here] (https://github.com/tudarmstadt-lt/GermaNER/wiki/File-Format), `-o OUTPUTFILE` is the tagged output file, and `-c CONFIGFILE` is the configuration file as explained [here](https://github.com/tudarmstadt-lt/GermaNER/wiki/Configuration-File) and 
+ Where `-t TESTFILE`, `-o OUTPUTFILE`, and `-c CONFIGFILE` are optional parameters.  `-t TESTFILE` is the document to be tagged,` -f TRAINFILE ` is the training data, as explained [here] (https://github.com/tudarmstadt-lt/GermaNER/wiki/File-Format), `-o OUTPUTFILE` is the tagged output file, and `-c CONFIGFILE` is the configuration file as explained [here](https://github.com/tudarmstadt-lt/GermaNER/wiki/Configuration-File) and 
     * To tag your document, the document format should be as it is explained here, run it as follows
 * Inside an application
 
