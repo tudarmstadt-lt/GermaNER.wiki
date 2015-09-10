@@ -4,11 +4,14 @@ The description on how to switch on and off single features can be found in [Use
 //TODO: Example for every feature
 
 ## Character and Word Features
+### N-gram Features
 This feature group consists of the first and last character uni-, bi- and trigrams of the current token,
 i.e.. prefixes and suffixes, time-shifted from -2 to +2. 
 
+### Character Category Pattern
 Similarly, character category pattern features, which are extracted from the current token based on unicode categories from clearTK are used, and were found to be an influential feature for the system. 
 
+### Word Feature
 Further, we use the words themselves as features in a window between -2 and 2
 
 ## NE Gazetteers
