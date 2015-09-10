@@ -3,7 +3,7 @@ How to run GermaNER:
 * From Commandline
 
     * Download the jar file from [here](https://github.com/tudarmstadt-lt/GermaNER/releases/download/germaNER0.9.1/GermaNER-09-09-2015.jar)
-    * Download the configuration file from [here](https://github.com/tudarmstadt-lt/GermaNER/blob/master/germanner/src/main/resources/config.properties)
+    * Download the configuration file from [here](https://github.com/tudarmstadt-lt/GermaNER/releases/download/germaNER0.9.1/config.properties)
     * To train a model, run it as follows
        1. `java -jar -t TESTFILE` OR
        1. `java -jar -t TESTFILE -o OUTPUTFILE` OR
