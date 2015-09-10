@@ -21,10 +21,12 @@ For the FreebaseList, several Freebase lists containing proper nouns were merged
 Several other gazetteers were incorporated as features, such as personal name lists extracted with the NameRec tool from ASV Toolbox (Biemann et al., 2008) from large, publicly available corpora. 
 
 ## Parts of Speech
+### Clark's Unsupervised POS-tagger
 We have incorporated automatically induced POS tags as POS features. This POS induction is based on the system by
 Clark (2003), which clusters words into different classes in an unsupervised fashion, based on distributional
 and morphological information. For this setup, we have used 10 million sentences, which are part of the Leipzig Corpora Collection Richter et al. (2006), and induced 256 different classes.
 
+### Mate POS tagger
 Additionally, we experimented with classical POS features using the Mate POS tagger (Bohnet, 2010). Our tool will not include this feature as the licenses of the POS tagger and its training data would render our tool unusable for commercial purposes. However, we will provide the possibility to add this feature so that it can be used in an
 academic setting.
 
