@@ -16,8 +16,10 @@ What makes GermaNER German specific is the resources used to generate different 
 
 # Extending GermaNER feature extractors
 Extending the existing feature extractors requires changing the source code in a couple of places and re-compiling GermaNER.
-Below we will explain how to extend feature extractors for GermaNER. we will have two kinds of feature extractor extensions. The first type is where we like to include a binary feature extractor which checks existence of a word in a list. An example is if a token is a first name, last name, organization name, and so on. The second type of feature exctractor is a feature lookup extension. This type of feature extractor require a `<key,value>` pair, where the extractor looks for a `value` for a given `key`. The key is a single word and the value can be anything such as POS tag, lemma, stemm, topic clastur lable, and so on.
+Below we will explain how to extend feature extractors for GermaNER. we will have two kinds of feature extractor extensions. The first type is where we like to include a binary feature extractor which checks existence of a word in a list. An example is if a token is a first name, last name, organization name, and so on. 
+
+The second type of feature exctractor is a feature lookup extension. This type of feature extractor require a `<key,value>` pair, where the extractor looks for a `value` for a given `key`. The key is a single word and the value can be anything such as POS tag, lemma, stemm, topic clastur lable, and so on.
 
 ### Binary/Existence feature extractor extension template
 
-### Lookup/<key,value> feature extractor extension template
+### Lookup/`<key,value>` feature extractor extension template
