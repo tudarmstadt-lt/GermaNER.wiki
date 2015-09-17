@@ -22,6 +22,7 @@ However, if you want to test one of your own models, add the `-c CONFIGFILE` and
 
 * From source
 
+
     * Get the source code from using git
 `git clone https://github.com/tudarmstadt-lt/GermaNER.git`
     * Compile GermaNER using the following command
