@@ -11,5 +11,5 @@ What makes GermaNER German specific is the resources used to generate different 
    * topicCluster500.txt:
    * uperCasetopicClaster.txt:
    * clark10m256
-* Zip the new datasets as data.zip and re-compile the from source. See [here](https://github.com/tudarmstadt-lt/GermaNER/wiki/User-Guide) how to compile from source code.
+* Zip the new datasets as data.zip and compile it from source. See [here](https://github.com/tudarmstadt-lt/GermaNER/wiki/User-Guide) how to compile from source code.
 # Extending GermaNER feature extractors
