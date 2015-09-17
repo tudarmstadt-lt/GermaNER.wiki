@@ -29,4 +29,4 @@ However, if you want to test one of your own models, add the `-c CONFIGFILE` and
 
    `mvn clean install -Dmaven.test.skip=true`
 
-The generated jar will be available under the *target* folder
+The generated jar will be available under the **target** folder
