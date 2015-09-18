@@ -39,9 +39,9 @@ To include the binary feature extractor of your own,
 
 * If you change the configuration property name in the configuration file, or you implement new feature extractor, change the following line in the file [/src/main/java/de/tu/darmstadt/lt/ner/annotator/GetFeaturesFromConfigFile.java](https://github.com/tudarmstadt-lt/GermaNER/blob/master/germaner/src/main/java/de/tu/darmstadt/lt/ner/annotator/GetFeaturesFromConfigFile.java)
 
-` if (aProp.getProperty("listFeature").equals("1")) {
-            germaNERfeatures.add(new MyFeatureFunctionExtractor(new CoveredTextExtractor<Token>(),
-                    new TemplateBinaryFeatureExtractor()));
-        }`
+>` if (aProp.getProperty("listFeature").equals("1")) {`
+>            `germaNERfeatures.add(new MyFeatureFunctionExtractor(new CoveredTextExtractor<Token>(),`
+>                    `new TemplateBinaryFeatureExtractor()));`
+ >       }`
 
 ### Lookup/`<key,value>` feature extractor extension template
