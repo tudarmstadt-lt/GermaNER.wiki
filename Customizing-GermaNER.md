@@ -26,7 +26,7 @@ To include the binary feature extractor of your own,
 
 [src/main/java/de/tu/darmstadt/lt/ner/feature/extractor/TemplateBinaryFeatureExtractor.java](https://github.com/tudarmstadt-lt/GermaNER/blob/master/germaner/src/main/java/de/tu/darmstadt/lt/ner/feature/extractor/TemplateBinaryFeatureExtractor.java)
 
-* Change the name of feature file "listFileName.tsv", in the following line. The file should have one feature value per line (for example list of First names or Location names)
+* Change the name of your feature file to "listFileName.tsv", in the following line. The file should have one feature value per line (for example list of first names or location names). 
 
 ` br = (BufferedReader) reader.getReader("listFileName.tsv");`
 
