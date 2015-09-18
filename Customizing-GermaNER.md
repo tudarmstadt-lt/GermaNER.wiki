@@ -43,7 +43,7 @@ To include the binary feature extractor of your own,
 >            `germaNERfeatures.add(new MyFeatureFunctionExtractor(new CoveredTextExtractor<Token>(),`
 >                    `new TemplateBinaryFeatureExtractor()));`
  >       `}`
-
+* Finaly build the jar file. See build GermaNER from [source](https://github.com/tudarmstadt-lt/GermaNER/wiki/User-Guide#from-source) for details.
 ### Lookup/`<key,value>` feature extractor extension template
 Extending dictionary based features is similar to the binary feature extension. To add dictionary based feature extractor:
 * Download the source code and modify the following file
@@ -68,3 +68,5 @@ Extending dictionary based features is similar to the binary feature extension. 
 >            `germaNERfeatures.add(new MyFeatureFunctionExtractor(new CoveredTextExtractor<Token>(),`
 >                    `new TemplateLookupFeatureExtractor()));`
  >       `}`
+
+* Finaly build the jar file. See build GermaNER from [source](https://github.com/tudarmstadt-lt/GermaNER/wiki/User-Guide#from-source) for details.
