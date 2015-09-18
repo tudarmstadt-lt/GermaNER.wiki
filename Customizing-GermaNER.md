@@ -55,3 +55,16 @@ Extending dictionary based features is similar to the binary feature extension. 
 
 `br = (BufferedReader) reader.getReader("lookUpFileName.tsv");`
 
+* Add the following line to the end of the configuration property file so that it looks like the following. If you change the property name, make sure you also change the property name, in the following step.
+ 
+    `....`  
+    `useCharacterCategoryFeature=1`  
+    `lookUpFeature=1`  
+    `....`  
+
+* If you change the configuration property name in the configuration file, or you implement new feature extractor, change the following line in the file [/src/main/java/de/tu/darmstadt/lt/ner/annotator/GetFeaturesFromConfigFile.java](https://github.com/tudarmstadt-lt/GermaNER/blob/master/germaner/src/main/java/de/tu/darmstadt/lt/ner/annotator/GetFeaturesFromConfigFile.java)
+
+>` if (aProp.getProperty("lookUpFeature").equals("1")) {`
+>            `germaNERfeatures.add(new MyFeatureFunctionExtractor(new CoveredTextExtractor<Token>(),`
+>                    `new TemplateLookupFeatureExtractor()));`
+ >       `}`
