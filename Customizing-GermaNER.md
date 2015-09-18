@@ -42,6 +42,6 @@ To include the binary feature extractor of your own,
 >` if (aProp.getProperty("listFeature").equals("1")) {`
 >            `germaNERfeatures.add(new MyFeatureFunctionExtractor(new CoveredTextExtractor<Token>(),`
 >                    `new TemplateBinaryFeatureExtractor()));`
- >       }`
+ >       `}`
 
 ### Lookup/`<key,value>` feature extractor extension template
