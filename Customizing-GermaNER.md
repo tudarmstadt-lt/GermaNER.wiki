@@ -30,9 +30,13 @@ To include the binary feature extractor of your own,
 
 ` br = (BufferedReader) reader.getReader("listFileName.tsv");`
 
-* Add to the configuration property file so that it looks like the following. If you change the property name, make sure you also change the property name, in the following step.
+* Add the following line to the end of the configuration property file so that it looks like the following. If you change the property name, make sure you also change the property name, in the following step.
  
-`listFeature=1`
+`
+....
+useCharacterCategoryFeature=1
+listFeature=1
+....`
 
 * If you change the configuration property name in the configuration file, or you implement new feature extractor, change the following line in the file [/src/main/java/de/tu/darmstadt/lt/ner/annotator/GetFeaturesFromConfigFile.java](https://github.com/tudarmstadt-lt/GermaNER/blob/master/germaner/src/main/java/de/tu/darmstadt/lt/ner/annotator/GetFeaturesFromConfigFile.java)
 
