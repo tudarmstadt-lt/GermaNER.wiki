@@ -34,8 +34,11 @@ To include the binary feature extractor of your own,
  
 `
 ....
+
 useCharacterCategoryFeature=1
+
 listFeature=1
+
 ....`
 
 * If you change the configuration property name in the configuration file, or you implement new feature extractor, change the following line in the file [/src/main/java/de/tu/darmstadt/lt/ner/annotator/GetFeaturesFromConfigFile.java](https://github.com/tudarmstadt-lt/GermaNER/blob/master/germaner/src/main/java/de/tu/darmstadt/lt/ner/annotator/GetFeaturesFromConfigFile.java)
