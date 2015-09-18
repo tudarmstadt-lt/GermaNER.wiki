@@ -1,6 +1,6 @@
 How to run GermaNER:
 
-* From Commandline
+###  From Commandline
 
     * Download the jar file from [here](https://github.com/tudarmstadt-lt/GermaNER/releases/download/germaNER0.9.1/GermaNER-09-09-2015.jar) or if you don't have enough memory, use GermaNER without freebase features from [here] (https://github.com/tudarmstadt-lt/GermaNER/releases/download/germaNER0.9.1/GermaNER-nofb-09-09-2015.jar) -> the corresponding configuration file is found [here](https://github.com/tudarmstadt-lt/GermaNER/releases/download/germaNER0.9.1/config-nofreebase.properties)
     * Download the configuration file from [here](https://github.com/tudarmstadt-lt/GermaNER/releases/download/germaNER0.9.1/config.properties)
@@ -16,11 +16,11 @@ However, if you want to test one of your own models, add the `-c CONFIGFILE` and
 
  Where `-t TESTFILE`, `-o OUTPUTFILE`, and `-c CONFIGFILE` are optional parameters.  `-t TESTFILE` is the document to be tagged,` -f TRAINFILE ` is the training data, as explained [here] (https://github.com/tudarmstadt-lt/GermaNER/wiki/File-Format), `-o OUTPUTFILE` is the tagged output file, and `-c CONFIGFILE` is the configuration file as explained [here](https://github.com/tudarmstadt-lt/GermaNER/wiki/Configuration-File) and `-d OUTPUTFOLDER` is the directory where the model will be saved (if`-d `is not provided, a folder called `output` will be created and the model will be stored therein.)
     * To tag your document, the document format should be as it is explained here, run it as follows
-* Inside an application
+###  Inside an application
 
   TODO
 
-* From source
+###  From source
     * Get the source code of [GermaNER](https://github.com/tudarmstadt-lt/GermaNER) using git
 
     `git clone https://github.com/tudarmstadt-lt/GermaNER.git`
