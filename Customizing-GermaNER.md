@@ -26,7 +26,7 @@ To include the binary feature extractor of your own,
 
 [src/main/java/de/tu/darmstadt/lt/ner/feature/extractor/TemplateBinaryFeatureExtractor.java](https://github.com/tudarmstadt-lt/GermaNER/blob/master/germaner/src/main/java/de/tu/darmstadt/lt/ner/feature/extractor/TemplateBinaryFeatureExtractor.java)
 
-* Change the name of your feature file to "listFileName.tsv", in the following line. The file should have one feature value per line (for example list of first names or location names). 
+* Change the name of your feature file to **listFileName.tsv**, in the following line. The file should have one feature value per line (for example list of first names or location names). 
 
 ` br = (BufferedReader) reader.getReader("listFileName.tsv");`
 
@@ -45,3 +45,13 @@ To include the binary feature extractor of your own,
  >       `}`
 
 ### Lookup/`<key,value>` feature extractor extension template
+Extending dictionary based features is similar to the binary feature extension. To add dictionary based feature extractor:
+* Download the source code and modify the following file
+
+[src/main/java/de/tu/darmstadt/lt/ner/feature/extractor/TemplateBinaryFeatureExtractor.java](https://github.com/tudarmstadt-lt/GermaNER/blob/master/germaner/src/main/java/de/tu/darmstadt/lt/ner/feature/extractor/TemplateLookupFeatureExtractor.java)
+
+* Change the name of your feature file to **lookUpFileName.tsv**, in the following line. The file should have TAB separated file where the first column is the word/token and the second column contains the feature value (example **word TAB POS-TAG**) 
+
+
+`br = (BufferedReader) reader.getReader("lookUpFileName.tsv");`
+
