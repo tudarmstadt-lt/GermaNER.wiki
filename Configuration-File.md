@@ -2,7 +2,7 @@ The [configuration file](https://github.com/tudarmstadt-lt/GermaNER/releases/dow
 
 Below are most important configuration elements.
 
-_**Note**_:The you should use the same feature settings (see below) as the training one when you tag texts. The default model means that all of the following features are used for training so that the tagging also should use all the features.
+_**Note**_:The you should use the same feature settings (see below) as the training one when you tag texts. The default model contains all of the following features, meaning that all features are used for training.
 
 Setting a feature to =0 means turning it off, whereas setting it to =1 means turning it on. 
 
