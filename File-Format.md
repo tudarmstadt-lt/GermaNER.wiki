@@ -12,11 +12,11 @@ The test data supported is a one TAB separated file, where the first column is a
 Example
 
 
-Gleich
-darauf
-entwirft
-er
-seine
+Gleich  
+darauf  
+entwirft  
+er  
+seine  
 Selbstdarstellung
 "
 Ecce
