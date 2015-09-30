@@ -13,19 +13,19 @@ Example
 
 > Gleich
 > darauf
-> entwirft
-> er
-> seine
-> Selbstdarstellung
-> "
-> Ecce
-> homo
-> "
-> in
-> enger
-> Auseinandersetzung
-> mit
-> diesem
-> Bild
-> Jesu
+  entwirft
+  er
+  seine
+  Selbstdarstellung
+  "
+  Ecce
+  homo
+  "
+  in
+  enger
+  Auseinandersetzung
+  mit
+  diesem
+  Bild
+  Jesu
 
