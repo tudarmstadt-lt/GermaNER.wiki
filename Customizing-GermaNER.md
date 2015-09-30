@@ -7,7 +7,7 @@ What makes GermaNER German specific is the resources used to generate different 
 * Replace the following datasets (in [data.zip](https://github.com/tudarmstadt-lt/GermaNER/blob/master/germaner/src/main/resources/data.zip)), with the same name and same data format
    * [200k_2d_wordlists](https://github.com/tudarmstadt-lt/GermaNER/wiki/Features#word-similarity)
    * [topicCluster.txt](https://github.com/tudarmstadt-lt/GermaNER/wiki/Features#topic-clusters)
-   * (topicCluster50.txt](https://github.com/tudarmstadt-lt/GermaNER/wiki/Features#topic-clusters)
+   * [topicCluster50.txt](https://github.com/tudarmstadt-lt/GermaNER/wiki/Features#topic-clusters)
    * [topicCluster200.txt](https://github.com/tudarmstadt-lt/GermaNER/wiki/Features#topic-clusters)
    * [topicCluster500.txt](https://github.com/tudarmstadt-lt/GermaNER/wiki/Features#topic-clusters)
    * [uperCasetopicClaster.txt](https://github.com/tudarmstadt-lt/GermaNER/wiki/Features#topic-clusters)
