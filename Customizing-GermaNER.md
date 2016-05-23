@@ -4,7 +4,7 @@ GermaNER is easily customizable either for different languages or different appl
 
 What makes GermaNER German specific is the resources used to generate different features. Some of the features such as the Clark POS induced file, the distributional thesaurus used for similarity, and the topic model class label feature files are solely used for German datasets. To adapt GermaNER for different languages:
 * Download the source code from [GermaNER] 
-* Replace the following datasets (in [data.zip](https://github.com/tudarmstadt-lt/GermaNER/blob/master/germaner/src/main/resources/data.zip)), with the same name and same data format
+* Replace the following datasets (in [data.zip](https://github.com/tudarmstadt-lt/GermaNER/releases/download/germaNER0.9.1/data.zip)), with the same name and same data format
    * [200k_2d_wordlists](https://github.com/tudarmstadt-lt/GermaNER/wiki/Features#word-similarity)
    * [topicCluster.txt](https://github.com/tudarmstadt-lt/GermaNER/wiki/Features#topic-clusters)
    * [topicCluster50.txt](https://github.com/tudarmstadt-lt/GermaNER/wiki/Features#topic-clusters)
