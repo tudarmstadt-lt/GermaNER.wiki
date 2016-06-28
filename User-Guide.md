@@ -27,6 +27,6 @@ However, if you want to test one of your own models, add the `-c CONFIGFILE` and
 
     * Compile GermaNER using the following command
 
-   `mvn clean install -Dmaven.test.skip=true`
+   `mvn clean install -Dmaven.test.skip=true -Drat.skip=true`
 
 The generated jar will be available under the **target** folder
